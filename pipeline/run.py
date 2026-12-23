@@ -37,7 +37,7 @@ def main(argv: list = None) -> int:
     """Read the command line, run the pipeline and log the summary. Returns the exit code."""
     parser = argparse.ArgumentParser(description="Load order files and build the daily sales summary.")
     parser.add_argument("--date", help="load only the file of this day, as YYYY-MM-DD")
-    parser.add_argument("--db", default=str(DEFAULT_DB), help="database file")
+    parser.add_argument("--db", default=str(DEFAULT_DB), help="database file (default: data/pipeline.db)")
     args = parser.parse_args(argv)
     logging.basicConfig(level=logging.INFO, format="%(levelname)-7s %(name)s: %(message)s")
 
