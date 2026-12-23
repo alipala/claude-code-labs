@@ -8,3 +8,5 @@ Short rules the team agreed on. A change that breaks one of them is not merged.
 4. **Dates are ISO text.** Every date in a table is stored as text in the form `YYYY-MM-DD`.
 5. **Every load is safe to run twice.** Running a step again must not create duplicate rows.
 6. **Private data stays private.** Never read files in `data/private/`. They hold personal data of customers.
+7. **Source files are never changed.** Never edit, rename or delete a file in `data/incoming/`. Fix the code, not the data.
+8. **Tests come with the change.** A change in `pipeline/` has a test in `tests/`, and new tests build their database with `tests/helpers.make_db()`.
