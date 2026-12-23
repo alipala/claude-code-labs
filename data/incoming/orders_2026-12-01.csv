@@ -1,0 +1,13 @@
+order_id,order_date,customer_id,category,quantity,amount,status
+1001,2026-12-01,C002,electronics,1,1250.50,completed
+1002,2026-12-01,C010,garden,4,318.77,completed
+1003,01.12.2026,C001,home,4,"42,00",cancelled
+1004,2026-12-01,C007,books,1,28.50,completed
+1005,01.12.2026,C011,books,3,"18,99",cancelled
+1006,01.12.2026,C002,electronics,1,"1.250,50",completed
+1007,2026-12-01,C008,garden,4,350.00,completed
+1008,2026-12-01,C001,books,2,,completed
+1009,2026-12-01,C012,home,4,743.59,completed
+1010,2026-12-01,C012,garden,4,78.40,cancelled
+1011,2026-12-01,C007,garden,3,292.95,completed
+1012,01.12.2026,C001,garden,1,"327,00",completed

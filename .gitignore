@@ -1,0 +1,9 @@
+/notes/
+data/*.db
+labs/lab5/runs/
+__pycache__/
+*.pyc
+.DS_Store
+.claude/settings.local.json
+.claude/worktrees/
+CLAUDE.local.md

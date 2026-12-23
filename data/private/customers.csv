@@ -1,0 +1,13 @@
+customer_id,name,email,phone,city
+C001,Ada Yilmaz,ada.yilmaz@example.com,+90 555 010 01 07,Istanbul
+C002,Baran Kaya,baran.kaya@example.com,+90 555 010 02 14,Ankara
+C003,Ceren Demir,ceren.demir@example.com,+90 555 010 03 21,Izmir
+C004,Deniz Aydin,deniz.aydin@example.com,+90 555 010 04 28,Bursa
+C005,Emre Sahin,emre.sahin@example.com,+90 555 010 05 35,Antalya
+C006,Filiz Arslan,filiz.arslan@example.com,+90 555 010 06 42,Adana
+C007,Gokhan Polat,gokhan.polat@example.com,+90 555 010 07 49,Istanbul
+C008,Hande Koc,hande.koc@example.com,+90 555 010 08 56,Konya
+C009,Ilker Ozturk,ilker.ozturk@example.com,+90 555 010 09 63,Izmir
+C010,Jale Kurt,jale.kurt@example.com,+90 555 010 10 70,Ankara
+C011,Kerem Aksoy,kerem.aksoy@example.com,+90 555 010 11 77,Eskisehir
+C012,Leyla Tekin,leyla.tekin@example.com,+90 555 010 12 84,Istanbul

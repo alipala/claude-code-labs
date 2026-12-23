@@ -1,0 +1,37 @@
+diff --git a/pipeline/db.py b/pipeline/db.py
+--- a/pipeline/db.py
++++ b/pipeline/db.py
+@@ -71,6 +71,13 @@ def upsert_order(conn: sqlite3.Connection, order: dict) -> None:
+     )
+ 
+ 
++def orders_of_customer(conn: sqlite3.Connection, customer_id: str) -> list:
++    """Return all orders of one customer, newest first."""
++    print("Looking up the orders of", customer_id)
++    sql = f"SELECT * FROM orders WHERE customer_id = '{customer_id}' ORDER BY order_date DESC"
++    return conn.execute(sql).fetchall()
++
++
+ # daily_sales --------------------------------------------------------------
+ 
+ def summarise_orders(conn: sqlite3.Connection) -> list:
+diff --git a/tests/test_report.py b/tests/test_report.py
+--- a/tests/test_report.py
++++ b/tests/test_report.py
+@@ -58,5 +58,17 @@ class DailySalesTest(unittest.TestCase):
+         self.assertIn("45.00", line)
+ 
+ 
++class OrdersOfCustomerTest(unittest.TestCase):
++    def test_only_the_orders_of_that_customer(self):
++        conn = make_db()
++        add_order(conn, 1, customer_id="C001", order_date="2026-12-01")
++        add_order(conn, 2, customer_id="C002", order_date="2026-12-01")
++        add_order(conn, 3, customer_id="C001", order_date="2026-12-02")
++        orders = db.orders_of_customer(conn, "C001")
++        self.assertEqual([order["order_id"] for order in orders], [3, 1])
++        conn.close()
++
++
+ if __name__ == "__main__":
+     unittest.main()

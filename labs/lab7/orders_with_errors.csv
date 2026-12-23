@@ -1,0 +1,11 @@
+order_id,order_date,customer_id,category,quantity,amount,status
+2001,2026-12-06,C001,books,1,24.50,completed
+2002,2026-12-06,C004,home,2,310.00,completed
+2003,2026-13-06,C002,garden,1,80.00,completed
+2004,2026-12-06,C007,electronics,1,12O0.00,completed
+2005,06/12/2026,C003,books,3,36.00,completed
+2006,2026-12-06,C009,home,1,n/a,completed
+2007,2026-12-06,C005,garden,2,,completed
+2008,2026-12-06,C010,books,1,19.90,cancelled
+2009,soon,C006,home,1,unknown,completed
+2010,2026-12-06,C008,electronics,1,899.00,completed
